@@ -1,0 +1,42 @@
+*   commit 4c6b7356ea4ad59fd1404cafb7bf807821217ea6 (HEAD -> main)
+|\  Merge: ded4722 9d2133c
+| | Author: kushaan1 <kushaan.nagpal02@gmail.com>
+| | Date:   Mon Nov 3 13:50:19 2025 -0500
+| | 
+| |     Merge branch 'iss53'
+| | 
+| * commit 9d2133c5054869213acfe1921448c12c4e99f3d1
+| | Author: kushaan1 <kushaan.nagpal02@gmail.com>
+| | Date:   Mon Nov 3 13:49:44 2025 -0500
+| | 
+| |     Finish the new footer [issue 53]
+| | 
+| * commit 200e96451d6694de8c4871232b4934afcec4e87d
+| | Author: kushaan1 <kushaan.nagpal02@gmail.com>
+| | Date:   Mon Nov 3 13:44:43 2025 -0500
+| | 
+| |     Create new footer [issue 53]
+| | 
+* | commit ded47228bfbcf7600f4964f1bbf7a62f9a2c689d
+|/  Author: kushaan1 <kushaan.nagpal02@gmail.com>
+|   Date:   Mon Nov 3 13:46:55 2025 -0500
+|   
+|       Fix broken email address
+| 
+* commit 32ce1f00c0daec904ba2004c790230e8f8e1e954
+| Author: kushaan1 <kushaan.nagpal02@gmail.com>
+| Date:   Mon Nov 3 13:40:12 2025 -0500
+| 
+|     Make other changes
+|   
+| * commit b2b3a74df3218a9117ee121db6b3f9acaf37600c (testing)
+|/  Author: kushaan1 <kushaan.nagpal02@gmail.com>
+|   Date:   Mon Nov 3 13:37:59 2025 -0500
+|   
+|       Make a change
+| 
+* commit 4c8acb0e03e2b96c83863653575ed7ebd99a7479
+  Author: kushaan1 <kushaan.nagpal02@gmail.com>
+  Date:   Mon Nov 3 13:27:54 2025 -0500
+  
+      Initial commit
